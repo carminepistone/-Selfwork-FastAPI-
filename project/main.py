@@ -58,3 +58,8 @@ async def aggiungi_libro(nuovo_libro: Libro):
         "messaggio": "Libro aggiunto (simulazione)",
         "dati_ricevuti": nuovo_libro
     }
+    
+    
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=True)
