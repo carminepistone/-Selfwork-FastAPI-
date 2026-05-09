@@ -1,5 +1,5 @@
 [project]
-name = "fastapi"
+name = "libreria_api"
 version = "0.1.0"
 description = ""
 authors = [
@@ -8,11 +8,15 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.0.0"
 ]
 
 [tool.poetry]
-packages = [{include = "fastapi", from = "src"}]
+packages = [{include = "libreria_api", from = "src"}]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+

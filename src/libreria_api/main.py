@@ -10,6 +10,7 @@ class Categoria(str, Enum):
     gialli = "gialli"
     tecnologia = "tecnologia"
 
+
 class Libro(BaseModel):
     titolo: str = Field(default="Il Signore degli Anelli", examples=["Il codice da Vinci"])
     autore: str = Field(default="J.R.R. Tolkien", examples=["Dan Brown"])
